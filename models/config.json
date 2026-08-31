@@ -1,0 +1,25 @@
+{
+  "project_name": "Norne Reservoir AI Proxy Model",
+  "task": "Time Series Forecasting (Multivariate)",
+  "champion_model": "Seq2Seq Stacked LSTM",
+  "sequence_length": 14,
+  "forecast_horizon_days": 1,
+  "features": [
+    "Oil_Change",
+    "Gas_Change",
+    "Water_Change",
+    "Pressure_Change",
+    "Oil_Change_Lag1",
+    "Pressure_Change_Lag1",
+    "Oil_Change_3D_Mean",
+    "Shutin_Flag",
+    "Oil_Velocity",
+    "Oil_Norm_30D"
+  ],
+  "shutin_cutoff": 0.1,
+  "final_metrics": {
+    "test_r2": 0.9767,
+    "test_mae": 17.37,
+    "test_rmse": 110.16
+  }
+}
